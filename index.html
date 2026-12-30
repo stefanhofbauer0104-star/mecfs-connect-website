@@ -1,69 +1,168 @@
 <!doctype html>
-<html lang="de">
+<html lang="de" data-theme="light">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="ME/CFS Connect – Gemeinsam mit ME/CFS &amp; Post-COVID">
-<title>Startseite | ME/CFS Connect</title>
-<link rel="stylesheet" href="style.css">
-<link rel="icon" href="mecfs-logo.jpg">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="MECFS Connect verbindet Menschen mit ME/CFS oder Post-COVID und ihre Angehörigen in Deutschland und Österreich. Entdecke die App und erfahre, wann es losgeht.">
+<link rel="canonical" href="https://mecfs-connect.org/">
+<meta property="og:title" content="MECFS Connect · Finde Menschen, die dich verstehen.">
+<meta property="og:description" content="Für Menschen mit ME/CFS oder Post-COVID und Angehörige. Hol dir die einmalige Startinfo per E-Mail.">
+<meta property="og:image" content="https://mecfs-connect.org/lavendel-start.png">
+<meta property="og:url" content="https://mecfs-connect.org/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; media-src 'self'; form-action 'none'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>MECFS Connect · Gemeinsam mit ME/CFS und Post-COVID</title>
+<link rel="icon" href="assets/icon.webp">
+<link rel="stylesheet" href="homepage.css">
+<script src="homepage.js" defer></script>
 </head>
 <body>
-
-<header>
-<nav>
-<a class="brand" href="index.html"><img src="mecfs-logo.jpg" alt="ME/CFS Connect Logo">ME/CFS Connect</a>
-<a href="datenschutz.html">Datenschutz</a>
-<a href="impressum.html">Impressum</a>
-<a href="community-richtlinien.html">Richtlinien</a>
-<a href="nutzungsbedingungen.html">Nutzung</a>
-<a href="abo-bedingungen.html">Abo</a>
-</nav>
-</header>
-
-<main>
-
-<section class="hero">
-<h1>Finde Menschen, die dich wirklich verstehen. 💜</h1>
-<p>ME/CFS Connect verbindet Menschen mit ME/CFS und Post-COVID – für ehrliche Gespräche, gemeinsame Erfahrungen und echte Verbindungen, ohne sozialen Druck.</p>
-<img class="hero-art" src="lavendel-start.png" alt="Lavendelmotiv von ME/CFS Connect">
-</section>
-
-<h2>Mitgliedschaft und Verfügbarkeit</h2>
-<p>Unser Angebot richtet sich an Betroffene und Angehörige in Österreich und Deutschland. Ob die App und neue Abos bereits verfügbar sind, siehst du im jeweiligen App Store.</p>
-<p>Mit dem Monatsabo kannst du Mitgliederprofile ansehen, Kontaktanfragen senden und mit bestätigten Kontakten privat chatten. Der reguläre Beitrag beträgt 4,99 € pro Monat. Es gilt der vor dem Kauf im Store angezeigte Preis. Das Abo verlängert sich monatlich und ist zum Ende des jeweiligen Abrechnungszeitraums kündbar. Mehr dazu findest du in den <a href="abo-bedingungen.html">Abo- und Kündigungsbedingungen</a>.</p>
-
-<p><small>Die Nutzung der Community ist ab 18 Jahren möglich.</small></p>
-
-<h2>Gemeinsam verbunden</h2>
-<p>In der Community kannst du andere Mitglieder entdecken, Kontaktanfragen senden und private Chats führen. Im virtuellen Gemeinschaftsgarten können Blumen durch gegenseitige Unterstützung wachsen.</p>
-
-<div class="tiles">
-<a class="tile" href="community-richtlinien.html"><strong>💜 Unsere Community</strong>Respekt, Privatsphäre und Rücksicht auf individuelle Grenzen.</a>
-<a class="tile" href="datenschutz.html"><strong>🛡️ Deine Daten</strong>Wie ME/CFS Connect persönliche und gesundheitsbezogene Angaben verarbeitet.</a>
-<a class="tile" href="impressum.html"><strong>✉️ Kontakt</strong>Informationen zum Betreiber und Kontaktmöglichkeiten.</a>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M7 4.9a1.3 1.3 0 0 1 1.95-1.13L21 10.86a1.31 1.31 0 0 1 0 2.26L8.95 20.23A1.3 1.3 0 0 1 7 19.1Z" stroke="none" fill="currentColor"/></symbol>
+<symbol id="heart" viewBox="0 0 24 24"><path d="M20.43 5.37a5.48 5.48 0 0 0-7.75 0l-.68.69-.69-.69a5.48 5.48 0 0 0-7.75 7.75L12 21.3l8.43-8.18a5.48 5.48 0 0 0 0-7.75Z"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.3"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2.1 2.1m11.4 11.4 2.1 2.1m0-15.6-2.1 2.1M6.3 17.7l-2.1 2.1"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M20.7 14A9 9 0 0 1 10 3.3 9 9 0 1 0 20.7 14Z"/></symbol>
+<symbol id="leaf" viewBox="0 0 24 24"><path d="M3 21 15 9M6 18C-2 2 15 6 21 3c-1 8 1 19-15 15Z"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+<symbol id="bars" viewBox="0 0 24 24"><path d="M3 7h18M3 17h18"/></symbol>
+<symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.6"/><path d="M2 20c0-7.5 14-7.5 14 0m-1-15a3.5 3.5 0 0 1 0 6.5M18 15q4 1 4 5"/></symbol>
+<symbol id="msg" viewBox="0 0 24 24"><path d="M4 18a9 9 0 0 1-1.6-5.3C2.4 7 6.8 3.4 12 3.4s9.6 3.6 9.6 9S17 21 12 21a11 11 0 0 1-4.1-.9L2.7 22Z"/><path d="M8 10h8m-8 5h4"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7.5 10V7a4.5 4.5 0 1 1 9 0v3M12 15v2"/></symbol>
+</defs></svg>
+<a href="#inhalt" class="skip">Zum Inhalt</a>
+<header id="oben"><div class="wrap head">
+<a href="#oben" class="brand"><img src="assets/icon.webp" width="46" height="46" alt="">MECFS Connect</a>
+<nav id="menu" aria-label="Hauptmenü"><a href="#app">Die App</a><a href="#gemeinschaft">Gemeinschaft</a><a href="#ueber">Über uns</a><a href="#beitrag">Mitgliedschaft</a><a href="#fragen">FAQ</a></nav>
+<div class="tools"><div class="modes">
+<button id="mode" class="circle" aria-expanded="false" aria-label="Anzeige ändern" title="Anzeige ändern" aria-controls="choices"><svg class="i"><use href="#sun"/></svg></button>
+<div id="choices" hidden><strong>Anzeige</strong>
+<button data-mode="light" aria-pressed="true"><svg class="i"><use href="#sun"/></svg>Hell</button>
+<button data-mode="dark" aria-pressed="false"><svg class="i"><use href="#moon"/></svg>Dunkel</button>
+<button data-mode="quiet" aria-pressed="false"><svg class="i"><use href="#leaf"/></svg>Reizarm</button></div>
 </div>
+<button class="primary compact" data-start><span data-cta>Startinfo erhalten</span><svg class="i"><use href="#arrow"/></svg></button>
+<button id="hamburger" class="circle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="menu"><svg class="i"><use href="#bars"/></svg></button></div>
+</div></header>
+<main id="inhalt">
+<section class="hero">
+<div class="land"></div>
+<div class="wrap hero-grid">
+<div class="intro">
+<p class="kicker"><svg class="i"><use href="#heart"/></svg> ME/CFS &amp; Post-COVID · Bald verfügbar</p>
+<h1>Finde Menschen,<br><em>die dich verstehen.</em></h1>
+<p class="lead">MECFS Connect verbindet Menschen mit ME/CFS oder Post‑COVID und ihre Angehörigen. Für Austausch, Freundschaft und Rückhalt. Ganz in deinem Tempo.</p>
+<div class="actions"><a class="primary desktop-explore" href="#app">App entdecken <svg class="i"><use href="#down"/></svg></a><button class="primary mobile-launch" data-start><span id="mobile-cta">Startinfo erhalten</span><svg class="i"><use href="#arrow"/></svg></button><button class="watch" data-video><span><svg class="i"><use href="#play"/></svg></span>Video ansehen</button></div>
+<noscript><p>Für die einmalige Startinfo <a href="mailto:kontakt@mecfs-connect.org?subject=Startinfo%20MECFS%20Connect&amp;body=Hallo%20Stefan%2C%0D%0A%0D%0Abitte%20informiere%20mich%20einmalig%20per%20E-Mail%2C%20sobald%20MECFS%20Connect%20startet.%0D%0A%0D%0AVielen%20Dank!">E-Mail an Stefan senden</a>.</p></noscript>
+<div class="fine"><span>4,99 € im Monat</span><b>·</b><span>Monatlich kündbar</span></div>
+</div>
+<div class="showcase">
+<div class="phone mainphone">
+<span class="sidebtn"></span><div class="glass">
+<div class="phonebar" aria-hidden="true"><span>9:41</span><span class="island"></span><svg viewBox="0 0 66 13" fill="currentColor"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="6" width="3" height="6" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/><path d="M23 4Q31-3 39 4L37 6Q31 1 25 6M26 7Q31 2.5 36 7L34 9Q31 6 28 9M29 10Q31 8 33 10l-2 3"/><rect x="44" y="1" width="19" height="11" rx="3" fill="none" stroke="currentColor"/><rect x="46" y="3" width="15" height="7" rx="1.5"/><path d="M64.5 5v4q3-2 0-4"/></svg></div>
+<img src="assets/lena.webp" width="1179" height="2556" alt="Entdecken in MECFS Connect mit dem fiktiven Beispielprofil von Lena, 34, aus Köln.">
+<div class="homeindicator"></div>
+</div></div>
+<svg aria-hidden="true" class="doodle" viewBox="0 0 115 108" fill="none">
+<path d="M71 88C55 77 19 67 22 42c3-20 26-18 37 2 6-29 34-40 38-18 4 19-21 51-26 62Z" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="m16 18-6-8m29 6L37 4M14 78l-8 6" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/></svg>
+<div class="greeting" aria-label="Beispielnachricht"><img src="assets/lukas3.webp" alt="" width="50" height="50"><div>Ich denke gerade an dich. <svg class="i"><use href="#heart"/></svg><br><span>Du musst nicht antworten.</span></div></div>
+</div>
+</div>
+<svg class="wave" viewBox="0 0 1440 62" preserveAspectRatio="none" aria-hidden="true"><path d="M0 29C290 99 550 16 846 16c220 0 414 46 594-2v48H0Z"/></svg>
+</section>
+<section class="partners wrap" aria-label="Partner">
+<div class="partnername">Unsere Partner</div><div class="partlogos">
+<img src="assets/biogena.webp" alt="BIOGENA" class="biogena"><img src="assets/hf.webp" alt="HistaFood" class="hf"><img src="assets/hm.webp" alt="histameany" class="hm">
+</div>
+</section>
+<section id="app" class="section tour">
+<div class="wrap tour-grid">
+<div class="tour-art"><div class="phone demo"><div class="glass"><img id="shot" src="assets/groups.webp" alt="Öffentliche Gruppen in der App" loading="lazy"></div></div>
+<div class="swatches" hidden aria-label="Ansicht in der Beispielabbildung"><button data-style="light" aria-pressed="true">Normal</button><button data-style="dark" aria-pressed="false">Dunkel</button><button data-style="quiet" aria-pressed="false">Reizarm</button></div></div>
+<div class="tour-info">
+<p class="kicker">Ein Blick in die App</p>
+<h2>Wie viel Kontakt<br><em>tut dir heute gut?</em></h2>
+<div class="features">
+<button aria-expanded="true" data-feature="groups"><svg class="i"><use href="#msg"/></svg><strong>Erst einmal mitlesen</strong><svg class="i more"><use href="#plus"/></svg></button>
+<p>In „Heute wenig Kraft“ kannst du einfach dabei sein. In weiteren Gruppen geht es um ME/CFS, das Leben mit Post-COVID oder den Alltag als Angehörige.</p>
+<button aria-expanded="false" data-feature="lena"><svg class="i"><use href="#users"/></svg><strong>Passende Menschen finden</strong><svg class="i more"><use href="#plus"/></svg></button>
+<p hidden>Wähle Umkreis, Interessen und Themen für den Austausch. Auch nach Erkrankung und Schweregrad kannst du filtern. Sobald deine Kontaktanfrage angenommen wurde, könnt ihr privat schreiben.</p>
+<button aria-expanded="false" data-feature="screen4-light"><svg class="i"><use href="#sun"/></svg><strong>Die Anzeige anpassen</strong><svg class="i more"><use href="#plus"/></svg></button>
+<p hidden>Wähle zwischen normaler, dunkler und reizarmer Ansicht. Im reizarmen Modus treten Bilder und Farben in den Hintergrund.</p>
+<button aria-expanded="false" data-feature="garden"><svg class="i"><use href="#leaf"/></svg><strong>Im Garten ein Licht anzünden</strong><svg class="i more"><use href="#plus"/></svg></button>
+<p hidden>Jedes Mitglied hat eine Blume im gemeinsamen Garten. Mit einem Licht kannst du jemandem zeigen, dass du an ihn denkst. Auch wenn dir die Worte fehlen.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="section wrap" id="gemeinschaft">
+<div class="center"><p class="kicker">Unsere Gemeinschaft</p><h2>Wir sind <em>füreinander da.</em></h2></div>
+<div class="stories">
+<article><img src="assets/therapist4.webp" class="storypic" alt="Illustration einer begleiteten Entspannung zu Hause" width="941" height="1672" loading="lazy"><h3>Gemeinsam zur Ruhe kommen</h3><p>Unsere Therapeutin begleitet uns live bei freiwilligen Übungen. Mach mit, solange es dir guttut, oder hör einfach zu. Bestätigte Termine geben wir in der App bekannt.</p></article>
+<article><img src="assets/interviewPhoto.webp" class="storypic" alt="Beispiel für ein Interview mit einer Ärztin" width="941" height="1672" loading="lazy"><h3>Wir nehmen dich mit</h3><p>Du entscheidest mit, welche spezialisierten Ärzte und Therapeuten wir besuchen. Stell deine Fragen vorab. Wo wir dürfen, übertragen wir live.</p></article>
+<article><img src="assets/support6.webp" class="storypic" alt="Zwei Hände, die einander Halt geben" width="941" height="1672" loading="lazy"><h3>Der „Wir für uns“-Topf</h3><p>Ein Teil der Beiträge, Unterstützung von Partnern und Spenden sollen Betroffenen in akuten Notlagen helfen. Über die Verwendung entscheiden wir gemeinsam.</p></article>
+</div>
+<p class="benefit"><svg class="i"><use href="#heart"/></svg><span><b>Vorteile bei unseren Partnern</b> · Als Mitglied findest du in der App aktuelle Vergünstigungen für ausgewählte Produkte. Du entscheidest selbst, ob du sie nutzt.</span></p>
+</section>
+<section id="ueber" class="founder">
+<div class="wrap quote">
+<p class="kicker">Die Idee hinter MECFS Connect</p>
+<blockquote>Hier darfst du dich auch nach Tagen wieder melden, ohne dich erst erklären zu müssen.</blockquote>
+<p>Ich bin Stefan und habe MECFS Connect gegründet, weil ich mir einen Ort gewünscht habe, an dem aus einem ersten Gespräch eine Freundschaft wachsen kann. Auch wenn die Kraft nicht jeden Tag zum Schreiben reicht.</p>
+<div class="sig"><span>Stefan</span> Gründer von MECFS Connect</div>
+</div>
+</section>
+<section class="wrap section join" id="beitrag">
+<div class="purpose"><p class="kicker">Deine Mitgliedschaft</p><h2>Hier gehörst<br><em>du dazu.</em></h2>
+<p>Dein Beitrag ermöglicht den Betrieb der App, die persönliche Betreuung, unsere Besuche vor Ort und die gemeinsamen Online-Treffen.</p>
+<p>Einen Teil davon geben wir in den „Wir für uns“-Topf.</p></div>
+<div class="price">
+<h3>Gemeinschaftsbeitrag</h3><div class="amount"><strong>4,99 €</strong> pro Monat</div>
+<ul><li><svg class="i"><use href="#check"/></svg>Profile, private Chats und Gruppen</li><li><svg class="i"><use href="#check"/></svg>Gemeinsame Angebote und Partnervorteile</li><li><svg class="i"><use href="#check"/></svg>Monatlich kündbar</li></ul>
+<button class="primary" data-start id="price-cta"><span data-cta>Startinfo erhalten</span><svg class="i"><use href="#arrow"/></svg></button>
 
-<h2>Hilfe mit deinem Konto</h2>
-<p>Bei Fragen zur Anmeldung, zu deiner Mitgliedschaft oder zu einer Meldung kannst du uns direkt kontaktieren. Bitte sende uns kein Passwort und keine medizinischen Unterlagen. Hier findest du auch die <a href="konto-loeschen.html">Hilfe zur Kontolöschung</a>.</p>
-
-<h2>Eine Gemeinschaft ohne Antwortdruck</h2>
-<p>Jeder Mensch hat unterschiedliche Energie und Bedürfnisse. Bei ME/CFS Connect ist es in Ordnung, Pausen zu machen und sich Zeit zum Antworten zu lassen.</p>
-
-<p><a class="button" href="mailto:kontakt@mecfs-connect.org">Kontakt aufnehmen</a></p>
-
+<p class="small">Für Erwachsene ab 18 in Deutschland und Österreich. Das Abo verlängert sich automatisch. Kündigung im jeweiligen Store zum Ende des Abrechnungszeitraums. <a href="abo-bedingungen.html">Abo-Details</a></p>
+</div>
+</section>
+<section class="questions section" id="fragen"><div class="wrap faq">
+<div><p class="kicker">Häufige Fragen</p><h2>Was möchtest<br><em>du wissen?</em></h2><p>Noch etwas offen? <a href="mailto:kontakt@mecfs-connect.org">Schreib uns</a></p></div>
+<div>
+<details><summary>Kann ich als Angehörige oder Angehöriger mitmachen?</summary><p>Ja. Du kannst im Profil angeben, dass du eine erkrankte Person begleitest, und in der Gruppe „Für Angehörige“ gezielt Kontakt zu anderen Angehörigen finden.</p></details>
+<details><summary>Muss ich etwas über meine Gesundheit angeben?</summary><p>Nein. Gesundheitsangaben wie dein Schweregrad sind freiwillig. Für dein Profil brauchst du einen Vor- oder Rufnamen. <a href="datenschutz.html">Mehr zum Datenschutz</a></p></details>
+<details><summary>Kann ich auch einfach nur mitlesen?</summary><p>Ja. In öffentlichen Gruppen siehst du die Beiträge, die ab deinem Beitritt erscheinen. Es gibt keine Pflicht, dich vorzustellen oder Nachrichten sofort zu beantworten.</p></details>
+<details><summary>Wo finde ich die nächsten Live-Termine?</summary><p>Bestätigte Termine für gemeinsame Einheiten geben wir in der App bekannt. Du entscheidest jedes Mal neu, ob und wie lange du dabei sein möchtest.</p></details>
+<details><summary>Wie kann ich meine Mitgliedschaft kündigen?</summary><p>Du kannst die automatische Verlängerung in der Aboverwaltung deines Stores beenden. Dein Zugang bleibt bis zum Ende des bezahlten Zeitraums bestehen. Eine Kontolöschung allein beendet dein Abo nicht. <a href="abo-bedingungen.html">Weitere Informationen</a></p></details>
+</div>
+</div></section>
 </main>
-
-<footer>
-© 2026 ME/CFS Connect · Gemeinsam mit ME/CFS &amp; Post-COVID<br>
-<a href="datenschutz.html">Datenschutz</a>
-<a href="impressum.html">Impressum</a>
-<a href="community-richtlinien.html">Richtlinien</a>
-<a href="nutzungsbedingungen.html">Nutzung</a>
-<a href="abo-bedingungen.html">Abo</a>
-<a href="konto-loeschen.html">Konto und Daten löschen</a><br>
-<a href="mailto:kontakt@mecfs-connect.org">kontakt@mecfs-connect.org</a>
-</footer>
-
-</body>
-</html>
+<footer><div class="wrap">
+<div class="foothead"><a href="#oben" class="brand"><img src="assets/icon.webp" width="40" height="40" alt="">MECFS Connect</a><a href="mailto:kontakt@mecfs-connect.org">kontakt@mecfs-connect.org</a></div>
+<div class="links"><a href="datenschutz.html">Datenschutz</a><a href="impressum.html">Impressum</a><a href="community-richtlinien.html">Community-Richtlinien</a><a href="nutzungsbedingungen.html">Nutzungsbedingungen</a><a href="abo-bedingungen.html">Abo</a><a href="konto-loeschen.html">Konto löschen</a><a href="kinderschutz.html">Kinderschutz</a></div>
+<div class="credits"><span>© MECFS Connect · Die App-Ansichten zeigen fiktive Profile. Die Szenen mit Personen sind illustrative KI-Bilder.</span><a href="#oben">Nach oben ↑</a></div>
+</div></footer>
+<dialog id="welcome" aria-labelledby="modal-heading">
+<button class="circle close" aria-label="Schließen" data-close><svg class="i"><use href="#close"/></svg></button>
+<div class="modalbody">
+<img src="assets/icon.webp" width="60" height="60" alt="">
+<h2 id="modal-heading">Sei von Anfang an dabei.</h2>
+<p>Schreib mir eine kurze E-Mail. Ich antworte dir einmal persönlich, sobald MECFS Connect startet.</p>
+<a class="primary compose" href="mailto:kontakt@mecfs-connect.org?subject=Startinfo%20MECFS%20Connect&amp;body=Hallo%20Stefan%2C%0D%0A%0D%0Abitte%20informiere%20mich%20einmalig%20per%20E-Mail%2C%20sobald%20MECFS%20Connect%20startet.%0D%0A%0D%0AVielen%20Dank!">E-Mail vorbereiten <svg class="i"><use href="#arrow"/></svg></a>
+<p class="small">Deine Anfrage geht erst raus, wenn du sie in deinem Mailprogramm absendest. Die Startinfo ist kostenlos und unabhängig von Verlosung und Abo.</p>
+<div class="address"><strong>Oder schreib direkt an</strong>
+<a href="mailto:kontakt@mecfs-connect.org?subject=Startinfo%20MECFS%20Connect&amp;body=Hallo%20Stefan%2C%0D%0A%0D%0Abitte%20informiere%20mich%20einmalig%20per%20E-Mail%2C%20sobald%20MECFS%20Connect%20startet.%0D%0A%0D%0AVielen%20Dank!">kontakt@mecfs-connect.org</a>
+<span>Betreff „Startinfo MECFS Connect“</span>
+<button type="button" class="copy" id="copy" hidden>Adresse kopieren</button><span id="copy-status" role="status"></span></div>
+<p class="small">Bitte schick keine Gesundheitsdaten. Wenn du es dir anders überlegst, genügt eine kurze E-Mail an dieselbe Adresse.</p>
+<details class="mail-privacy"><summary>Wie wird meine Adresse verwendet?</summary>
+<p>Stefan Hofbauer (MECFS Connect) verwendet deine Absenderadresse und deine Nachricht mit deiner Einwilligung ausschließlich für die einmalige Startinfo (Art. 6 Abs. 1 lit. a DSGVO). Die Anfrage ist freiwillig. Du kannst die Einwilligung jederzeit für die Zukunft widerrufen. Mit der Antwort oder deinem Widerruf endet die Nutzung für die Startinfo. Gesetzliche Aufbewahrungspflichten bleiben unberührt.</p>
+<p>Die Anfrage wird über die beteiligten E-Mail-Dienste zugestellt. An unsere Partner geben wir deine Adresse dafür nicht weiter. <a href="datenschutz.html">Datenschutz, Kontakt und deine Rechte</a></p></details>
+</div></dialog>
+<dialog id="film" aria-label="MECFS Connect im Video">
+<button class="circle close" aria-label="Video schließen" data-close><svg class="i"><use href="#close"/></svg></button>
+<video src="assets/einblick.mp4" preload="none" controls playsinline aria-label="App-Vorstellung mit eingeblendeten Texten und Musik"></video>
+<p>Ein Blick in MECFS Connect</p>
+</dialog>
+</body></html>
