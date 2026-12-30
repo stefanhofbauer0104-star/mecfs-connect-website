@@ -275,3 +275,34 @@ html[data-theme=quiet],html[data-theme=quiet] *{scroll-behavior:auto;transition:
 @media(max-width:366px){.mobile-launch .i{display:none}}
 
 @media (scripting:none){[data-start],.watch,.modes,#hamburger{display:none!important}.features p[hidden]{display:block!important}}
+.start-options{display:flex;gap:4px;padding:4px;background:var(--panel);border-radius:24px;margin:17px auto 20px}
+.start-options button{display:flex;gap:6px;align-items:center;justify-content:center;flex:1;min-height:44px;font-size:.92rem;font-weight:750;border-radius:22px}
+.start-options button[aria-pressed=true]{color:var(--violet);background:var(--canvas);box-shadow:0 2px 6px #37234f12}
+.switch-link{color:var(--violet);font-size:.89rem;font-weight:730;line-height:1.55;min-height:44px;padding:6px 0;margin-top:8px;text-decoration:underline;text-underline-offset:3px}
+.switch-link .i{margin-left:3px;width:16px}
+.entry{padding:16px 19px;border-radius:17px;background:var(--panel);text-align:left;font-size:.9rem;line-height:1.56;margin:16px 0 19px}
+.entry ol{padding:0 0 0 19px;margin-bottom:0}
+.entry li{padding-left:3px;margin:7px 0}
+.entry li::marker{font-weight:750;color:var(--violet)}
+.entry p.small{margin-top:10px;font-size:.81rem}
+.modalbody .prizes{font-size:.92rem;margin:10px 0 0}
+#draw-panel h3{font-size:1.21rem}
+#welcome .modalbody{padding:26px 26px 22px}
+#welcome .modalbody h2{margin-top:14px;font-size:1.85rem}
+#welcome .modalbody>img{width:45px;height:45px}
+#welcome{overscroll-behavior:contain}
+#welcome .close{position:sticky;top:10px;float:right;margin:10px 10px -53px 0;right:auto}
+.draw-link{min-height:51px}
+@media(max-width:1100px) and (min-width:1021px){nav{gap:14px}.head{gap:10px}.compact.primary{padding:0 15px}}
+@media(max-width:425px){#welcome .modalbody{padding:23px 15px 20px}#welcome .modalbody h2{font-size:1.54rem}.entry{padding:15px}.compose{padding:0 12px}.start-options button{font-size:.86rem}}
+@media(max-width:374px){.actions .watch span{display:none}.actions .watch{white-space:nowrap}#price-cta{padding-inline:10px}}
+@media(max-height:900px){
+  #welcome .modalbody{padding-block:18px}
+  #welcome .modalbody h2{margin:8px 0 12px}
+  #welcome .start-options{margin:10px auto 13px}
+  #welcome .compose{margin-top:13px}
+  #welcome .small,.mail-privacy,.address{margin-top:11px}
+  #welcome .address{gap:2px;padding:10px}
+  #welcome .switch-link{margin-top:2px}
+  #welcome .entry{padding-block:11px;margin:12px auto}
+}

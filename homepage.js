@@ -3,7 +3,7 @@ const $=sel=>document.querySelector(sel);
 const $$=sel=>Array.from(document.querySelectorAll(sel));
 const burger=$('#hamburger'), menu=$('#menu'), mode=$('#mode'), choices=$('#choices');
 const welcome=$('#welcome'), film=$('#film'), player=$('#film video');
-const cta='Startinfo erhalten';
+const cta='Startinfo & Verlosung';
 $$('[data-cta]').forEach(x=>x.textContent=cta);
 const callout=document.createElement('button');
 callout.className='primary nav-cta';
@@ -39,8 +39,22 @@ $$('[data-mode]').forEach(b=>b.onclick=()=>{
   $$('[data-mode]').forEach(o=>o.setAttribute('aria-pressed',String(o===b)));
   toggleMode(false);mode.focus();
 });
+function selectStartOption(draw,focus){
+  const first=$('#notify-option'), second=$('#draw-option');
+  first.setAttribute('aria-pressed',String(!draw));
+  second.setAttribute('aria-pressed',String(draw));
+  $('#notify-panel').hidden=draw;
+  $('#draw-panel').hidden=!draw;
+  if(focus)(draw?second:first).focus({preventScroll:true});
+  welcome.scrollTop=0;
+}
+$('#notify-option').onclick=()=>selectStartOption(false,false);
+$('#draw-option').onclick=()=>selectStartOption(true,false);
+$('#to-draw').onclick=()=>selectStartOption(true,true);
+$('#to-notify').onclick=()=>selectStartOption(false,true);
 function showForm(){
   toggleMenu(false);
+  selectStartOption(false,false);
   welcome.showModal();
   welcome.querySelector('[data-close]').focus({preventScroll:true});
 }
@@ -70,7 +84,10 @@ if(navigator.clipboard && window.isSecureContext){
     }
   };
 }
-welcome.addEventListener('close',()=>feedback.textContent='');
+welcome.addEventListener('close',()=>{
+  feedback.textContent='';
+  $('.mail-privacy').open=false;
+});
 const features=$$('[data-feature]');
 const views={groups:'Öffentliche Gruppen',lena:'Ein fiktives Profil in Entdecken','screen4-light':'Gruppen in der normalen Ansicht','screen4-dark':'Gruppen in der dunklen Ansicht','screen4-quiet':'Gruppen in der reizarmen Ansicht',garden:'Der gemeinsame Garten'};
 function setShot(name){

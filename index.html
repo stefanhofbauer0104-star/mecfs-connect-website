@@ -12,8 +12,8 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; media-src 'self'; form-action 'none'; connect-src 'none'; object-src 'none'; base-uri 'none'">
 <title>MECFS Connect · Gemeinsam mit ME/CFS und Post-COVID</title>
 <link rel="icon" href="assets/icon.webp">
-<link rel="stylesheet" href="homepage.css">
-<script src="homepage.js" defer></script>
+<link rel="stylesheet" href="homepage.css?v=2">
+<script src="homepage.js?v=2" defer></script>
 </head>
 <body>
 <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -43,7 +43,7 @@
 <button data-mode="dark" aria-pressed="false"><svg class="i"><use href="#moon"/></svg>Dunkel</button>
 <button data-mode="quiet" aria-pressed="false"><svg class="i"><use href="#leaf"/></svg>Reizarm</button></div>
 </div>
-<button class="primary compact" data-start><span data-cta>Startinfo erhalten</span><svg class="i"><use href="#arrow"/></svg></button>
+<button class="primary compact" data-start><span data-cta>Startinfo &amp; Verlosung</span><svg class="i"><use href="#arrow"/></svg></button>
 <button id="hamburger" class="circle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="menu"><svg class="i"><use href="#bars"/></svg></button></div>
 </div></header>
 <main id="inhalt">
@@ -54,7 +54,7 @@
 <p class="kicker"><svg class="i"><use href="#heart"/></svg> ME/CFS &amp; Post-COVID · Bald verfügbar</p>
 <h1>Finde Menschen,<br><em>die dich verstehen.</em></h1>
 <p class="lead">MECFS Connect verbindet Menschen mit ME/CFS oder Post‑COVID und ihre Angehörigen. Für Austausch, Freundschaft und Rückhalt. Ganz in deinem Tempo.</p>
-<div class="actions"><a class="primary desktop-explore" href="#app">App entdecken <svg class="i"><use href="#down"/></svg></a><button class="primary mobile-launch" data-start><span id="mobile-cta">Startinfo erhalten</span><svg class="i"><use href="#arrow"/></svg></button><button class="watch" data-video><span><svg class="i"><use href="#play"/></svg></span>Video ansehen</button></div>
+<div class="actions"><a class="primary desktop-explore" href="#app">App entdecken <svg class="i"><use href="#down"/></svg></a><button class="primary mobile-launch" data-start><span id="mobile-cta">Startinfo &amp; Verlosung</span></button><button class="watch" data-video><span><svg class="i"><use href="#play"/></svg></span>Video ansehen</button></div>
 <noscript><p>Für die einmalige Startinfo <a href="mailto:kontakt@mecfs-connect.org?subject=Startinfo%20MECFS%20Connect&amp;body=Hallo%20Stefan%2C%0D%0A%0D%0Abitte%20informiere%20mich%20einmalig%20per%20E-Mail%2C%20sobald%20MECFS%20Connect%20startet.%0D%0A%0D%0AVielen%20Dank!">E-Mail an Stefan senden</a>.</p></noscript>
 <div class="fine"><span>4,99 € im Monat</span><b>·</b><span>Monatlich kündbar</span></div>
 </div>
@@ -122,7 +122,7 @@
 <div class="price">
 <h3>Gemeinschaftsbeitrag</h3><div class="amount"><strong>4,99 €</strong> pro Monat</div>
 <ul><li><svg class="i"><use href="#check"/></svg>Profile, private Chats und Gruppen</li><li><svg class="i"><use href="#check"/></svg>Gemeinsame Angebote und Partnervorteile</li><li><svg class="i"><use href="#check"/></svg>Monatlich kündbar</li></ul>
-<button class="primary" data-start id="price-cta"><span data-cta>Startinfo erhalten</span><svg class="i"><use href="#arrow"/></svg></button>
+<button class="primary" data-start id="price-cta"><span data-cta>Startinfo &amp; Verlosung</span><svg class="i"><use href="#arrow"/></svg></button>
 
 <p class="small">Für Erwachsene ab 18 in Deutschland und Österreich. Das Abo verlängert sich automatisch. Kündigung im jeweiligen Store zum Ende des Abrechnungszeitraums. <a href="abo-bedingungen.html">Abo-Details</a></p>
 </div>
@@ -148,21 +148,43 @@
 <div class="modalbody">
 <img src="assets/icon.webp" width="60" height="60" alt="">
 <h2 id="modal-heading">Sei von Anfang an dabei.</h2>
-<p>Schreib mir eine kurze E-Mail. Ich antworte dir einmal persönlich, sobald MECFS Connect startet.</p>
+<div class="start-options" role="group" aria-label="Infos zum App-Start">
+<button type="button" aria-pressed="true" aria-controls="notify-panel" id="notify-option">Startinfo</button>
+<button type="button" aria-pressed="false" aria-controls="draw-panel" id="draw-option"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v9h14v-9M12 8v13M12 8C8 8 5 7 5 4.7 5 1 11 2.4 12 8Zm0 0c4 0 7-1 7-3.3C19 1 13 2.4 12 8Z"/></svg>Verlosung</button>
+</div>
+<div id="notify-panel" role="region" aria-labelledby="notify-option">
+<p>Schreib mir eine E-Mail. Ich antworte dir persönlich, sobald MECFS Connect startet.</p>
 <a class="primary compose" href="mailto:kontakt@mecfs-connect.org?subject=Startinfo%20MECFS%20Connect&amp;body=Hallo%20Stefan%2C%0D%0A%0D%0Abitte%20informiere%20mich%20einmalig%20per%20E-Mail%2C%20sobald%20MECFS%20Connect%20startet.%0D%0A%0D%0AVielen%20Dank!">E-Mail vorbereiten <svg class="i"><use href="#arrow"/></svg></a>
-<p class="small">Deine Anfrage geht erst raus, wenn du sie in deinem Mailprogramm absendest. Die Startinfo ist kostenlos und unabhängig von Verlosung und Abo.</p>
+<p class="small">Sende die E-Mail selbst ab. Die einmalige Startinfo ist kostenlos, ohne Abo und unabhängig von der Verlosung.</p>
+<button type="button" class="switch-link" id="to-draw">Was gibt es zum Start zu gewinnen? <svg class="i"><use href="#arrow"/></svg></button>
 <div class="address"><strong>Oder schreib direkt an</strong>
 <a href="mailto:kontakt@mecfs-connect.org?subject=Startinfo%20MECFS%20Connect&amp;body=Hallo%20Stefan%2C%0D%0A%0D%0Abitte%20informiere%20mich%20einmalig%20per%20E-Mail%2C%20sobald%20MECFS%20Connect%20startet.%0D%0A%0D%0AVielen%20Dank!">kontakt@mecfs-connect.org</a>
 <span>Betreff „Startinfo MECFS Connect“</span>
 <button type="button" class="copy" id="copy" hidden>Adresse kopieren</button><span id="copy-status" role="status"></span></div>
-<p class="small">Bitte schick keine Gesundheitsdaten. Wenn du es dir anders überlegst, genügt eine kurze E-Mail an dieselbe Adresse.</p>
+<p class="small">Bitte schick keine Gesundheitsdaten. Abmelden kannst du dich per E-Mail an dieselbe Adresse.</p>
 <details class="mail-privacy"><summary>Wie wird meine Adresse verwendet?</summary>
 <p>Stefan Hofbauer (MECFS Connect) verwendet deine Absenderadresse und deine Nachricht mit deiner Einwilligung ausschließlich für die einmalige Startinfo (Art. 6 Abs. 1 lit. a DSGVO). Die Anfrage ist freiwillig. Du kannst die Einwilligung jederzeit für die Zukunft widerrufen. Mit der Antwort oder deinem Widerruf endet die Nutzung für die Startinfo. Gesetzliche Aufbewahrungspflichten bleiben unberührt.</p>
 <p>Die Anfrage wird über die beteiligten E-Mail-Dienste zugestellt. An unsere Partner geben wir deine Adresse dafür nicht weiter. <a href="datenschutz.html">Datenschutz, Kontakt und deine Rechte</a></p></details>
+</div>
+<div id="draw-panel" role="region" aria-labelledby="draw-option" hidden>
+<h3>Verlosung zum App-Start</h3>
+<p class="prizes">Von <strong>HistaFood</strong> gibt es ein HistaStarter-Set und Produkte wie Bio GemüseSoße und Bio NussStreich. <strong>Histameany</strong> verlost mit uns 10 Gutscheine zu je 10 €.</p>
+<div class="entry"><strong>So bist du bei der Verlosung dabei</strong>
+<ol>
+<li>Trage dich vor dem offiziellen App-Start kostenlos in die Verlosungsliste ein.</li>
+<li>Registriere dich in den ersten drei Tagen nach dem Start mit derselben E-Mail-Adresse in der App.</li>
+<li>Schließe das reguläre Monatsabo für <strong>4,99 € pro Monat</strong> ab. Es verlängert sich automatisch und ist monatlich kündbar.</li>
+</ol>
+<p class="small">Ab 18 Jahren mit Wohnsitz in Deutschland oder Österreich. Pro Person ist eine Teilnahme möglich.</p>
+</div>
+<a class="primary draw-link" href="https://docs.google.com/forms/d/e/1FAIpQLSfMX0P5BL9N1ocF0JjidIFJSm-mLP1sGe3tsouQi5OQgEiu7Q/viewform" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Zur Verlosung <svg class="i"><use href="#arrow"/></svg></a>
+<p class="small">Das Formular mit den vollständigen Teilnahmebedingungen öffnet sich bei Google Forms. Wenn du bereits auf der Verlosungsliste stehst, brauchst du dich dort kein zweites Mal einzutragen.</p>
+<button type="button" class="switch-link" id="to-notify">Separate Startinfo per E-Mail erhalten</button>
+</div>
 </div></dialog>
 <dialog id="film" aria-label="MECFS Connect im Video">
 <button class="circle close" aria-label="Video schließen" data-close><svg class="i"><use href="#close"/></svg></button>
-<video src="assets/einblick.mp4" preload="none" controls playsinline aria-label="App-Vorstellung mit eingeblendeten Texten und Musik"></video>
-<p>Ein Blick in MECFS Connect</p>
+<video src="assets/einblick.mp4?v=2" preload="none" controls playsinline aria-label="MECFS Connect ist bald verfügbar. Einblicke mit eingeblendeten Texten und Musik."></video>
+<p>MECFS Connect · Bald verfügbar</p>
 </dialog>
 </body></html>
