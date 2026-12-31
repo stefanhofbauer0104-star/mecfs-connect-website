@@ -63,6 +63,14 @@ $$('[data-video]').forEach(b=>b.onclick=()=>{
   film.showModal();
   player.play().catch(()=>{ /* Der Player hat eigene Bedienelemente. */ });
 });
+$('.discover-preview').addEventListener('click',event=>{
+  if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+  const preview=$('#entdecken-bild');
+  if(!preview.showModal)return;
+  event.preventDefault();
+  preview.showModal();
+  preview.scrollTop=0;
+});
 $$('dialog').forEach(d=>{
   d.querySelector('[data-close]').onclick=()=>d.close();
   d.addEventListener('click',e=>{
